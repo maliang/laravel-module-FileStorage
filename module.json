@@ -1,0 +1,23 @@
+{
+    "name": "FileStorage",
+    "alias": "filestorage",
+    "description": "通用存储模块，提供文件上传、图片处理、多驱动支持",
+    "keywords": ["storage", "upload", "file", "image"],
+    "version": "1.0.0",
+    "type": "foundation",
+    "priority": 20,
+    "source": "core",
+    "market_id": null,
+    "repository": null,
+    "requires": [],
+    "license": {
+        "type": "free",
+        "key": null,
+        "domains": null,
+        "expires_at": null
+    },
+    "providers": [
+        "Modules\\FileStorage\\Providers\\FileStorageServiceProvider"
+    ],
+    "files": []
+}
